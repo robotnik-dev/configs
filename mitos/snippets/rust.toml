@@ -1,0 +1,14 @@
+[[snippet]]
+name = "Insert Test module"
+prefix = "testmod"
+scope = "rust"
+description = "Test module with test function"
+body = '''#[cfg(test)]
+mod tests {
+	use super::*;
+
+	#[test]
+	fn test_$1() {
+		$0
+	}
+}'''

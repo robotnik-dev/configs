@@ -1,0 +1,38 @@
+[editor]
+welcome-screen = false
+bufferline = "multiple"
+
+[editor.lsp.inlay-hints]
+enable = true
+
+[editor.breadcrumb]
+enable = true
+path = "full"
+
+[editor.soft-wrap]
+enable = true
+wrap-indicator = "↪"
+
+[commands]
+":hints" = ":toggle lsp.inlay-hints.enable"
+
+[commands.":lazygit"]
+commands = [':open %sh_interactive{lazygit}']
+desc = "Open lazygit for vcs"
+completer = ":lg"
+
+[keys.normal]
+"A-." = ":buffer-next"
+"A-," = ":buffer-previous"
+C-h = ":hints"
+C-s = ":write"
+A-w = ":buffer-close"
+C-f = "fold_toggle"
+A-s = "snippet_picker"
+
+[keys.normal.backspace]
+g = ":lazygit"
+
+[keys.file-explorer]
+A-n = "unbound"
+C-n = "create_path"
