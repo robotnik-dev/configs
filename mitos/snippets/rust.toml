@@ -12,3 +12,10 @@ mod tests {
 		$0
 	}
 }'''
+
+[[snippet]]
+name = "Standard Derives"
+prefix = "add-standard-derives"
+scope = "rust"
+description = "Adds standard derive macros"
+body = '''#[derive(Debug, Clone, Copy, PartialEq, Eq)]'''

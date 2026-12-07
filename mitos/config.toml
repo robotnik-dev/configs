@@ -28,7 +28,6 @@ C-h = ":hints"
 C-s = ":write"
 A-w = ":buffer-close"
 C-f = "fold_toggle"
-A-s = "snippet_picker"
 S-g = "goto_word"
 
 [keys.normal.backspace]
